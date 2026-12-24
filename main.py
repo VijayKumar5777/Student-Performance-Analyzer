@@ -5,8 +5,11 @@ from statistics import mean, median, pvariance, pstdev
 from pathlib import Path
 
 INPUT_FILE = Path("students.csv")
-CLEANED_FILE = Path("students_cleaned.csv")
-REPORT_FILE = Path("student_report.json")
+
+OUTPUT_DIR = Path("sample_outputs")
+
+CLEANED_FILE = OUTPUT_DIR / "students_cleaned.csv"
+REPORT_FILE = OUTPUT_DIR / "student_report.json"
 
 SUBJECTS = [
     "mathematics",
