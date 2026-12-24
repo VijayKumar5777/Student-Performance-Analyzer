@@ -1,0 +1,47 @@
+{
+    "total_valid_students": 6,
+    "invalid_rows_skipped": 2,
+    "duplicate_rows_skipped": 1,
+    "class_average": 81.88,
+    "passed_students": 5,
+    "failed_students": 1,
+    "topper": {
+        "student_id": "105",
+        "name": "Karan",
+        "average": 92.75
+    },
+    "subject_statistics": {
+        "mathematics": {
+            "mean": 77.33,
+            "median": 81.5,
+            "variance": 355.89,
+            "standard deviation": 18.87,
+            "maximum marks": 95.0,
+            "minimum marks": 38.0
+        },
+        "statistics": {
+            "mean": 86.67,
+            "median": 89.0,
+            "variance": 47.22,
+            "standard deviation": 6.87,
+            "maximum marks": 95.0,
+            "minimum marks": 74.0
+        },
+        "computer_science": {
+            "mean": 85.67,
+            "median": 85.0,
+            "variance": 75.56,
+            "standard deviation": 8.69,
+            "maximum marks": 97.0,
+            "minimum marks": 72.0
+        },
+        "english": {
+            "mean": 77.83,
+            "median": 78.0,
+            "variance": 77.14,
+            "standard deviation": 8.78,
+            "maximum marks": 89.0,
+            "minimum marks": 67.0
+        }
+    }
+}

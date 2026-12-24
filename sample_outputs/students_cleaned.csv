@@ -1,0 +1,7 @@
+student_id,name,mathematics,statistics,computer_science,english,average,result
+101,Rahul,85.0,90.0,88.0,89.0,88.0,Pass
+102,Aman,92.0,88.0,95.0,78.0,88.25,Pass
+103,Priya,78.0,95.0,82.0,67.0,80.5,Pass
+104,Neha,76.0,82.0,80.0,78.0,79.0,Pass
+105,Karan,95.0,91.0,97.0,88.0,92.75,Pass
+106,Meera,38.0,74.0,72.0,67.0,62.75,Fail
