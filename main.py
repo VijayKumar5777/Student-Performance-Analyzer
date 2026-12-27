@@ -21,7 +21,7 @@ SUBJECTS = [
 def calculate_average(number):
     if len(number) == 0:
         raise ValueError("CANNOT calculate average of EMPTY DATA")
-    return mean(number)
+    return round(mean(number),2)
 
 def load_data(file_path):
     students = []
@@ -46,6 +46,8 @@ def load_data(file_path):
 
                 if not student_id or not name:
                     raise ValueError("Student ID or Name Missing")
+                if not student_id.isdigit():
+                    raise ValueError("only integral student ids are accepted")
                 if student_id in seen_ids:
                     duplicate_rows += 1
                     print(f"duplicate row detected at Row Number : {row_number}")
@@ -217,6 +219,7 @@ def main():
         print("Report Generation Cancelled")
         print("---------xxxxxxxx-----------")
         return
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     write_cleaned_data(students, CLEANED_FILE)
     report = generate_report(data)
     save_report(report, REPORT_FILE)
